@@ -1,0 +1,59 @@
+body {
+  background: #fafafa;
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.app {
+  text-align: center;
+}
+
+h1 {
+  color: #333;
+}
+
+.status {
+  margin-bottom: 15px;
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+.board {
+  display: grid;
+  grid-template-columns: repeat(3, 100px);
+  gap: 5px;
+  justify-content: center;
+  margin-bottom: 15px;
+}
+
+.square {
+  width: 100px;
+  height: 100px;
+  font-size: 2rem;
+  border: 2px solid #333;
+  background: white;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.square:hover {
+  background: #f0f0f0;
+}
+
+.restart {
+  background: #007bff;
+  border: none;
+  color: white;
+  padding: 10px 20px;
+  font-size: 1rem;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.restart:hover {
+  background: #0056b3;
+}
